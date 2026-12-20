@@ -1,0 +1,1 @@
+import{n as e}from"./deviceIdentity-BW9h0e9f.js";import{E as t}from"./index-DlhXpGBY.js";var n=e({method:`POST`}).handler(t(`c8afb44bf8537ec25ce97ab612fd2fbc0ab7fdd99b8d880c8de5e78272be2355`));export{n as t};

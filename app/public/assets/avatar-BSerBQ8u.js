@@ -1,0 +1,1 @@
+var e=`/assets/avatar-eyXByq_0.jpg`;export{e as t};
