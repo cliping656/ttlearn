@@ -1,0 +1,14 @@
+[Unit]
+Description=TikTok sale key notification watcher (Larpfy endpoint orders)
+After=network.target tiktok-editor.service
+
+[Service]
+Type=simple
+User=root
+ExecStart=/usr/bin/node /opt/key-notify-watcher/watcher.js
+Restart=always
+RestartSec=5
+Environment=TZ=Asia/Kolkata
+
+[Install]
+WantedBy=multi-user.target

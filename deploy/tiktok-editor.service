@@ -1,0 +1,16 @@
+[Unit]
+Description=TikTok Editor App (Reels Lab)
+After=network.target
+
+[Service]
+Type=simple
+User=tiktok-editor
+WorkingDirectory=/opt/tiktok-editor
+EnvironmentFile=/etc/tiktok-editor/app.env
+ExecStart=/usr/bin/node /opt/tiktok-editor/server/index.mjs
+Restart=always
+RestartSec=5
+Environment=TZ=Asia/Kolkata
+
+[Install]
+WantedBy=multi-user.target
